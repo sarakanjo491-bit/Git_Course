@@ -1,2 +1,4 @@
 # Git_Course
-For Elzero web schoolGit course
+For Elzero web school Git course
+
+## Project Notes
